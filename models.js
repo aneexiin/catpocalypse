@@ -51,9 +51,6 @@ export function cat(root,n=0){
  for(let j=-1;j<2;j++)soft(face,stripe,j*.18,.50,.483,.088,j?.21:.32,.096).rotation.z=j*.17
  ball(face,'#692f40',0,-.119,.634,.147,.10,.08)
  ball(face,ink,0,-.292,.551,.128,.081,.067)
- soft(body,'#e73641',0,.822,.05,1.05,.223,1.04)
- const scarf=soft(body,'#ff3542',-.604,.726,.14,.56,.201,.18);scarf.rotation.z=.36
- ball(body,'#ffc038',0,.719,.59,.19,.205,.12)
  const tail=group(body,0,.52,-.47)
  for(let i=0;i<8;i++)ball(tail,i===7?white:i%3===2?stripe:c,.65*Math.sin(i*.32),i*.127,-.063*i,.26,.31,.26)
  return {obj,body,face,feet,tail,eyes}

@@ -35,3 +35,29 @@ h2{font:30px 'Russo One';margin:0 0 16px;color:#ffb85b}.panel button{width:100%;
 @media(pointer:coarse),(max-width:760px){#touch{display:block}#mission{bottom:auto;top:19%;font-size:13px;padding:6px 9px}#toast{bottom:25%;font-size:13px}}
 @media(max-aspect-ratio:1/1){main{left:6%;top:auto;bottom:5%;width:90vw;transform:none}#shade{background:linear-gradient(0deg,#12112c 3%,#181630e8 40%,transparent 68%)}h1{font-size:10vw;margin:10px 0 14px}p{font-size:15px;margin-bottom:20px}.wide{display:none}#trait{font-size:14px;margin:12px 0 19px}#roster{gap:9px}#roster button{width:min(15vw,60px)}.row button{padding:0 12px;font-size:16px;flex:1;min-height:50px}#buttons{gap:5px;top:2%}#buttons button{width:36px;min-height:36px;border-radius:12px}#buttons svg{width:19px}#status,#clock{top:2%;padding:7px;font-size:13px}#hp{font-size:17px;letter-spacing:1px}#stats{gap:5px}#clock{left:44%}#mission{top:12%}}
 @media(max-height:560px){main{top:50%;bottom:auto;transform:translateY(-50%)}.eyebrow,p{display:none}#roster button{width:44px}#trait{margin:12px 0}.row button{min-height:42px;font-size:16px}#mission{top:22%}}
+
+#dash{pointer-events:auto;position:absolute;bottom:4%;right:3%;font-size:15px;min-height:44px;background:#215b60;color:#aeffed}
+#dash:disabled{background:#242441;color:#d0ccdd}
+#mission{font-size:16px;max-width:96vw;white-space:normal}
+#clock.urgent{background:#982d48}
+#toast{max-width:95vw;white-space:normal}
+@media(pointer:coarse),(max-width:760px){#dash{bottom:calc(6% + 90px);right:5%;padding:0 12px;font-size:13px}#mission{font-size:13px;max-width:88vw;width:max-content}#toast{bottom:32%}}
+@media(max-width:500px){#clock{left:45%;font-size:12px;padding:8px 4px}#stats{font-size:12px}}
+
+#radar{position:absolute;inset:auto auto 4% 3%;width:clamp(128px,18vh,190px);height:auto;background:#181733eb;border:2px solid #fff4;border-radius:22px;box-shadow:0 4px 0 #100d25a6}
+#meow{pointer-events:auto;position:absolute;right:3%;bottom:calc(4% + 56px);min-height:44px;background:#574283;font-size:15px}
+#meow:disabled{background:#242441;color:#d0ccdd}
+@media(pointer:coarse),(max-width:760px){
+ #meow{right:5%;bottom:calc(6% + 144px);padding:0 12px;font-size:13px}
+ #radar{inset:calc(4% + 84px) auto auto 3%;width:104px}
+}
+@media(max-width:560px){
+ #radar{inset:auto auto calc(6% + 130px) 3%;width:88px;border-radius:14px}
+ #toast{bottom:42%;max-width:80vw;width:max-content}
+}
+@media(max-height:500px){
+ #radar{inset:4% auto auto 25%;width:71px;border-radius:12px}
+ #mission{top:auto;bottom:3%}
+ #toast{bottom:16%}
+ #status{padding:5px}
+}

@@ -44,7 +44,7 @@ export function town(scene){
  block(x,z,6,5,h,b);solids.push(b)
   const side=x>0?-1:1
  for(let k=1;k<=2;k++){
- const dx=side*(4.5-k*.47),dz=-1.85+(k-1)*1.62,ht=h*k/3
+ const dx=side*(4.48-k*.39),dz=(z===6?1:-1)*(1.85-(k-1)*1.62),ht=h*k/3
  shape(b,'#9b6150',dx,ht/2,dz,1.31,ht,1.55)
  shape(b,'#efbb7f',dx,ht-.05,dz,1.37,.1,1.6)
  block(x+dx,z+dz,1.31,1.55,ht)
@@ -52,7 +52,7 @@ export function town(scene){
  const wall=['#b26169','#827bb4','#45918f','#cc855c'][(solids.length+Math.floor((solids.length-1)/4))%4]
  shape(b,wall,0,h/2,0,6,h,5)
  shape(b,'#ffe0ab',0,h-.19,0,6.18,.19,5.19)
- shape(b,'#373654',0,h-.045,0,5.8,.09,4.8)
+ shape(b,'#373654',0,h-.022,0,5.8,.09,4.8)
  shape(b,'#373453',0,1,2.51,1.23,2,.1)
  for(const s of [-1,1]){
  shape(b,'#293051',s*1.83,1.38,2.52,1.65,1.56,.14)
@@ -78,7 +78,7 @@ export function town(scene){
  const xx=x-2.67+.12*i,zz=z+2.99+.12*Math.sin(i)
  box('#5a9a77',xx,.22,zz,.11,.43+i*.043,.1).rotation.z=(2-i)*.3}
  }
- for(const [x,z] of [[-5,0],[11,-8],[-11,13],[15,.7],[.3,-13],[-.4,11]]){
+ for(const [x,z] of [[-5,0],[10,-9.6],[-13,11],[15,.7],[.3,-13],[-.4,11]]){
  block(x,z,3.35,1.76,1.37)
  soft(base,'#ef7854',x,.57,z,3.35,.76,1.76)
  soft(base,'#273859',x-.15,1.05,z,1.88,.68,1.53)
@@ -87,7 +87,7 @@ export function town(scene){
  for(const k of [-1,1])box('#29283b',x+k*1.03,.32,z+s*.82,.64,.64,.24)
  box('!#ffec93',x+1.66,.68,z+s*.52,.06,.24,.33)}
  }
- for(const [x,z] of [[-9.85,-6],[2,-6],[10,-16],[-16,10],[9.85,6],[19.9,16],[-2,16],[-20,-16]]){
+ for(const [x,z] of [[-9.85,-6],[2,-3],[10,-16],[-16,10],[9.85,6],[20,16],[-2,18],[-20,-16]]){
  block(x,z,1.53,1.25,1.07)
  box('#3a917c',x,.5,z,1.5,1,1.2);box('#245c65',x,1,z,1.58,.14,1.28)
  }
@@ -107,4 +107,5 @@ export function town(scene){
  const lamp=new T.PointLight(0xffa645,8,7);lamp.position.set(0,2.6,2.8);scene.add(lamp)
  return obstacles
 }
+
 
