@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Catpocalypse • Девять жизней</title></head>
+<body>
+<canvas id="world"></canvas>
+<div id="shade"></div>
+<div id="buttons"><button id="sound" aria-label="Звук"></button><button id="full" aria-label="Во весь экран"></button><button id="pause" aria-label="Пауза" hidden>Ⅱ</button></div>
+<main id="menu">
+ <div class="eyebrow"><span id="paw"></span> КОШАЧЬЕ ВЫЖИВАНИЕ</div>
+ <h1>CAT<span>POCALYPSE</span></h1>
+ <p>Город захватили зомби. Собери корм, спаси четырёх<br class="wide"> котиков и продержись три ночи.</p>
+ <div id="roster"></div>
+ <div id="trait"></div>
+ <div class="row"><button id="start" class="primary">Играть <span>▶</span></button><button id="help">Как играть</button></div>
+</main>
+<div id="hud" hidden>
+ <div id="status"><div id="hp"></div><div id="stats"></div></div>
+ <div id="clock"></div>
+ <div id="pin"></div>
+ <div id="mission"></div><div id="toast"></div>
+ <div id="touch"><div id="stick"><i></i></div><button id="jump">↑</button></div>
+</div>
+<div id="modal" hidden><div class="panel"><h2></h2><div id="info"></div><button class="primary" id="ok"></button><button id="home">В меню</button></div></div>
+<script type="module" src="./game.js"></script>
+</body></html>

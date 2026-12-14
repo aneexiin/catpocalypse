@@ -1,0 +1,37 @@
+@import '@fontsource/russo-one/latin-400.css';
+@import '@fontsource/russo-one/cyrillic-400.css';
+@import '@fontsource/rubik/cyrillic-500.css';
+@import '@fontsource/rubik/latin-500.css';
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{margin:0;overflow:hidden;background:#191935;color:#fff4d8;font:500 17px Rubik,Arial,sans-serif}
+canvas,#shade,#hud,#modal{position:fixed;inset:0;width:100%;height:100%}
+#shade{background:linear-gradient(90deg,#10102cec 0%,#151433bd 30%,transparent 67%),linear-gradient(0deg,#100f2680,transparent 28%);pointer-events:none}
+#buttons,.row,#roster,.eyebrow,#trait,#stats{display:flex;align-items:center;gap:12px}
+#buttons{position:fixed;right:3%;top:4%;z-index:3}
+button,.panel,#clock,#status,#mission,#toast{color:inherit;background:#211f3de8;border:2px solid #ffffff36;border-radius:16px;box-shadow:0 4px 0 #100d25a6}
+button{cursor:pointer;font:400 18px 'Russo One',sans-serif;min-height:54px;padding:0 24px;transition:transform .15s,background .16s}
+button:hover{transform:translateY(-3px);background:#413a68}button:active{transform:translateY(2px)}
+#buttons button{width:48px;min-height:48px;padding:0;display:grid;place-items:center}
+svg{width:24px;height:24px;fill:currentColor;vertical-align:middle}
+main{position:absolute;left:6.5vw;top:50%;transform:translateY(-50%);width:55vw}
+.eyebrow{font:400 clamp(12px,1vw,18px) 'Russo One';letter-spacing:.18em;color:#ffbd66}
+h1{font:400 6.05vw/.99 'Russo One';margin:15px 0 24px;letter-spacing:-.055em;transform:rotate(-3deg) skew(-6deg);transform-origin:left;filter:drop-shadow(0 6px #21142c);-webkit-text-stroke:.08em #281932;paint-order:stroke}
+h1 span{color:#ff9944}p{line-height:1.55;color:#f5eef9;font-size:clamp(16px,1.42vw,24px);margin:0 0 4.5vh}
+#roster button{width:clamp(54px,5vw,86px);aspect-ratio:1;padding:6px;min-height:0;position:relative;background:#332f51}
+#roster button svg{width:100%;height:100%}#roster [aria-pressed=true]{border-color:#ffbf62;box-shadow:0 0 0 2px #ff9a4345,0 5px #91502f;background:#61403e;transform:translateY(-4px)}
+#roster small{position:absolute;bottom:-6px;right:-5px;background:#1a1731;border-radius:50%;padding:5px;width:26px;height:26px;color:#ffdca4}
+#trait{margin:20px 0 4.6vh;font-size:16px;color:#dbd8ef}#trait b{color:#ffc476}
+.primary{background:linear-gradient(#ffbd55,#ff8535);color:#311d28;border-color:#ffc16a;box-shadow:0 5px #ae462f,0 9px 22px #1f0c2e55;min-height:62px;padding:0 45px;font-size:24px}
+.primary:hover{background:#ffbf58}.primary span{font-size:.77em;margin-left:17px}
+#hud{pointer-events:none;text-align:center}#status,#clock,#pin,#mission,#toast{position:absolute;padding:12px 18px}
+#status{left:3%;top:4%}#hp{font-size:23px;color:#ff6677;letter-spacing:4px}#stats{justify-content:center;margin-top:3px}
+#clock,#mission,#toast{left:50%;transform:translateX(-50%);white-space:nowrap}#clock{top:4%;font:19px 'Russo One'}#mission{bottom:4%}#toast{bottom:15%;border-color:#ffc065;color:#ffd799}#toast:empty{display:none}
+#pin{font-size:25px;background:#1a173bbc;border-radius:50%;width:35px;height:35px;color:#ffdf72;text-shadow:0 2px 3px #24132e;transform:translate(-50%,-50%);padding:0}#pin b{display:inline-block}
+#modal{z-index:5;display:grid;place-items:center;background:#100e26a6;backdrop-filter:blur(6px)}
+.panel{width:min(92vw,460px);padding:28px;background:#22203f;line-height:1.55;max-height:96dvh;overflow:auto;touch-action:pan-y}.panel *{touch-action:pan-y}
+h2{font:30px 'Russo One';margin:0 0 16px;color:#ffb85b}.panel button{width:100%;margin-top:16px}#info b{color:#ffce85}
+#touch{display:none}#stick,#jump{position:absolute;bottom:6%;width:112px;height:112px;pointer-events:auto;background:#201e417c;border:2px solid #fff7;border-radius:50%;display:grid;place-items:center}#stick{left:5%}#stick i{border-radius:50%;width:48px;height:48px;background:#fff9}#jump{right:6%;width:78px;height:78px;font-size:32px}
+@media(pointer:coarse),(max-width:760px){#touch{display:block}#mission{bottom:auto;top:19%;font-size:13px;padding:6px 9px}#toast{bottom:25%;font-size:13px}}
+@media(max-aspect-ratio:1/1){main{left:6%;top:auto;bottom:5%;width:90vw;transform:none}#shade{background:linear-gradient(0deg,#12112c 3%,#181630e8 40%,transparent 68%)}h1{font-size:10vw;margin:10px 0 14px}p{font-size:15px;margin-bottom:20px}.wide{display:none}#trait{font-size:14px;margin:12px 0 19px}#roster{gap:9px}#roster button{width:min(15vw,60px)}.row button{padding:0 12px;font-size:16px;flex:1;min-height:50px}#buttons{gap:5px;top:2%}#buttons button{width:36px;min-height:36px;border-radius:12px}#buttons svg{width:19px}#status,#clock{top:2%;padding:7px;font-size:13px}#hp{font-size:17px;letter-spacing:1px}#stats{gap:5px}#clock{left:44%}#mission{top:12%}}
+@media(max-height:560px){main{top:50%;bottom:auto;transform:translateY(-50%)}.eyebrow,p{display:none}#roster button{width:44px}#trait{margin:12px 0}.row button{min-height:42px;font-size:16px}#mission{top:22%}}
